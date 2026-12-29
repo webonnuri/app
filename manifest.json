@@ -1,0 +1,12 @@
+{
+  "name": "WEB 대학청년부",
+  "short_name": "WEB",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F3F4F7",
+  "theme_color": "#2F4BA0",
+  "icons": [
+    { "src": "icon.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
